@@ -1,0 +1,159 @@
+[INFO] [launch]: All log files can be found below /home/singhvi_himank/.ros/log/2026-12-07-18-10-34-560090-sus1909-9635
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [9636]
+[INFO] [gz-2]: process started with pid [9638]
+[INFO] [parameter_bridge-3]: process started with pid [9640]
+[INFO] [detector_node-4]: process started with pid [9642]
+[INFO] [chase_node-5]: process started with pid [9644]
+[INFO] [target_mover-6]: process started with pid [9646]
+[INFO] [rqt_image_view-7]: process started with pid [9648]
+[parameter_bridge-3] [INFO] [1796647234.637423387] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796647234.640078354] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/chaser/camera/image (gz.msgs.Image) -> /chaser/camera/image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796647234.642318272] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/chaser/camera/depth_image (gz.msgs.Image) -> /chaser/camera/depth_image (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796647234.643199256] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/chaser/spectator (gz.msgs.Image) -> /chaser/spectator (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796647234.643806577] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/chaser/odometry (gz.msgs.Odometry) -> /model/chaser/odometry (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796647234.645431769] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/model/target/odometry (gz.msgs.Odometry) -> /model/target/odometry (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796647234.645900336] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/chaser/gazebo/command/twist (geometry_msgs/msg/Twist) -> /chaser/gazebo/command/twist (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796647234.646662740] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/chaser/enable (std_msgs/msg/Bool) -> /chaser/enable (gz.msgs.Boolean)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796647234.647354316] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/target/gazebo/command/twist (geometry_msgs/msg/Twist) -> /target/gazebo/command/twist (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796647234.647861631] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/target/enable (std_msgs/msg/Bool) -> /target/enable (gz.msgs.Boolean)] (Lazy 0)
+[detector_node-4] [INFO] [1796647236.364472629] [detector]: detector ready: /home/singhvi_himank/chase_ws/weights/model.pt
+[parameter_bridge-3] [INFO] [1796647238.464681405] [ros_gz_bridge]: Passing message from ROS std_msgs/msg/Bool to Gazebo gz.msgs.Boolean (showing msg only once per type)
+[parameter_bridge-3] [INFO] [1796647238.464871562] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+[INFO] [rqt_image_view-7]: sending signal 'SIGINT' to process[rqt_image_view-7]
+[INFO] [target_mover-6]: sending signal 'SIGINT' to process[target_mover-6]
+[INFO] [chase_node-5]: sending signal 'SIGINT' to process[chase_node-5]
+[INFO] [detector_node-4]: sending signal 'SIGINT' to process[detector_node-4]
+[INFO] [parameter_bridge-3]: sending signal 'SIGINT' to process[parameter_bridge-3]
+[INFO] [gz-2]: sending signal 'SIGINT' to process[gz-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[parameter_bridge-3] [INFO] [1796647842.828068497] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rqt_image_view-7] [INFO] [1796647842.828240752] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[detector_node-4] Traceback (most recent call last):
+[detector_node-4]   File "/home/singhvi_himank/chase_ws/install/drone_chase/lib/drone_chase/detector_node", line 33, in <module>
+[detector_node-4]     sys.exit(load_entry_point('drone-chase', 'console_scripts', 'detector_node')())
+[detector_node-4]   File "/home/singhvi_himank/chase_ws/build/drone_chase/drone_chase/detector_node.py", line 45, in main
+[detector_node-4]     rclpy.init(); rclpy.spin(Detector())
+[detector_node-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[detector_node-4]     executor.spin_once()
+[detector_node-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[detector_node-4]     self._spin_once_impl(timeout_sec)
+[detector_node-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[detector_node-4]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[detector_node-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[detector_node-4]     return next(self._cb_iter)
+[detector_node-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 677, in _wait_for_ready_callbacks
+[detector_node-4]     wait_set.wait(timeout_nsec)
+[detector_node-4] KeyboardInterrupt
+[target_mover-6] Traceback (most recent call last):
+[target_mover-6]   File "/home/singhvi_himank/chase_ws/install/drone_chase/lib/drone_chase/target_mover", line 33, in <module>
+[target_mover-6]     sys.exit(load_entry_point('drone-chase', 'console_scripts', 'target_mover')())
+[target_mover-6]   File "/home/singhvi_himank/chase_ws/build/drone_chase/drone_chase/target_mover.py", line 68, in main
+[target_mover-6]     rclpy.init(); rclpy.spin(Director())
+[target_mover-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[target_mover-6]     executor.spin_once()
+[target_mover-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[target_mover-6]     self._spin_once_impl(timeout_sec)
+[target_mover-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[target_mover-6]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[target_mover-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[target_mover-6]     return next(self._cb_iter)
+[target_mover-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 677, in _wait_for_ready_callbacks
+[target_mover-6]     wait_set.wait(timeout_nsec)
+[target_mover-6] KeyboardInterrupt
+[rqt_image_view-7] [INFO] [1796647842.843182031] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[chase_node-5] Traceback (most recent call last):
+[chase_node-5]   File "/home/singhvi_himank/chase_ws/build/drone_chase/drone_chase/chase_node.py", line 72, in main
+[chase_node-5]     try: rclpy.spin(n)
+[chase_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[chase_node-5]     executor.spin_once()
+[chase_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[chase_node-5]     self._spin_once_impl(timeout_sec)
+[chase_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[chase_node-5]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[chase_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[detector_node-4] Exception ignored in atexit callback: <bound method finalize._exitfunc of <class 'weakref.finalize'>>
+[detector_node-4] Traceback (most recent call last):
+[detector_node-4]   File "/usr/lib/python3.10/weakref.py", line 667, in _exitfunc
+[chase_node-5]     return next(self._cb_iter)
+[chase_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 677, in _wait_for_ready_callbacks
+[chase_node-5]     wait_set.wait(timeout_nsec)
+[chase_node-5] KeyboardInterrupt
+[chase_node-5] 
+[chase_node-5] During handling of the above exception, another exception occurred:
+[chase_node-5] 
+[chase_node-5] Traceback (most recent call last):
+[chase_node-5]   File "/home/singhvi_himank/chase_ws/install/drone_chase/lib/drone_chase/chase_node", line 33, in <module>
+[chase_node-5]     sys.exit(load_entry_point('drone-chase', 'console_scripts', 'chase_node')())
+[chase_node-5]   File "/home/singhvi_himank/chase_ws/build/drone_chase/drone_chase/chase_node.py", line 73, in main
+[chase_node-5]     finally: n.send(0, 0, 0)
+[chase_node-5]   File "/home/singhvi_himank/chase_ws/build/drone_chase/drone_chase/chase_node.py", line 65, in send
+[chase_node-5]     self.cmd.publish(t)
+[chase_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+[chase_node-5]     self.__publisher.publish(msg)
+[chase_node-5] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:389
+[chase_node-5] Error in sys.excepthook:
+[chase_node-5] Traceback (most recent call last):
+[chase_node-5]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 72, in apport_excepthook
+[chase_node-5]     from apport.fileutils import likely_packaged, get_recent_crashes
+[chase_node-5]   File "/usr/lib/python3/dist-packages/apport/__init__.py", line 5, in <module>
+[chase_node-5]     from apport.report import Report
+[chase_node-5]   File "/usr/lib/python3/dist-packages/apport/report.py", line 16, in <module>
+[chase_node-5]     from xml.parsers.expat import ExpatError
+[chase_node-5]   File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+[chase_node-5]   File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+[chase_node-5]   File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+[chase_node-5]   File "<frozen importlib._bootstrap_external>", line 879, in exec_module
+[chase_node-5]   File "<frozen importlib._bootstrap_external>", line 1012, in get_code
+[chase_node-5]   File "<frozen importlib._bootstrap_external>", line 672, in _compile_bytecode
+[chase_node-5] KeyboardInterrupt
+[chase_node-5] 
+[chase_node-5] Original exception was:
+[chase_node-5] Traceback (most recent call last):
+[chase_node-5]   File "/home/singhvi_himank/chase_ws/build/drone_chase/drone_chase/chase_node.py", line 72, in main
+[chase_node-5]     try: rclpy.spin(n)
+[chase_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[chase_node-5]     executor.spin_once()
+[chase_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[chase_node-5]     self._spin_once_impl(timeout_sec)
+[chase_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[detector_node-4]     f()
+[detector_node-4]   File "/usr/lib/python3.10/weakref.py", line 591, in __call__
+[detector_node-4]     return info.func(*info.args, **(info.kwargs or {}))
+[detector_node-4]   File "/home/singhvi_himank/bullet_cam_venv/lib/python3.10/site-packages/torch/library.py", line 676, in _del_library
+[detector_node-4]     _clear_torch_ops_cache(op_defs)
+[detector_node-4]   File "/home/singhvi_himank/bullet_cam_venv/lib/python3.10/site-packages/torch/library.py", line 645, in _clear_torch_ops_cache
+[detector_node-4]     namespace._dir.remove(name)
+[detector_node-4] KeyboardInterrupt: 
+[ERROR] [target_mover-6]: process has died [pid 9646, exit code -2, cmd '/home/singhvi_himank/chase_ws/install/drone_chase/lib/drone_chase/target_mover --ros-args --params-file /tmp/launch_params_v24ndk8c -r chaser/cmd_vel:=/chaser/gazebo/command/twist -r target/cmd_vel:=/target/gazebo/command/twist -r chaser/odom:=/model/chaser/odometry -r target/odom:=/model/target/odometry -r chase_status:=/chase/status'].
+[chase_node-5]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[chase_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[chase_node-5]     return next(self._cb_iter)
+[chase_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 677, in _wait_for_ready_callbacks
+[chase_node-5]     wait_set.wait(timeout_nsec)
+[chase_node-5] KeyboardInterrupt
+[chase_node-5] 
+[chase_node-5] During handling of the above exception, another exception occurred:
+[chase_node-5] 
+[chase_node-5] Traceback (most recent call last):
+[chase_node-5]   File "/home/singhvi_himank/chase_ws/install/drone_chase/lib/drone_chase/chase_node", line 33, in <module>
+[chase_node-5]     sys.exit(load_entry_point('drone-chase', 'console_scripts', 'chase_node')())
+[chase_node-5]   File "/home/singhvi_himank/chase_ws/build/drone_chase/drone_chase/chase_node.py", line 73, in main
+[chase_node-5]     finally: n.send(0, 0, 0)
+[chase_node-5]   File "/home/singhvi_himank/chase_ws/build/drone_chase/drone_chase/chase_node.py", line 65, in send
+[chase_node-5]     self.cmd.publish(t)
+[chase_node-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+[chase_node-5]     self.__publisher.publish(msg)
+[chase_node-5] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:389
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 9640]
+[ERROR] [chase_node-5]: process has died [pid 9644, exit code 1, cmd '/home/singhvi_himank/chase_ws/install/drone_chase/lib/drone_chase/chase_node --ros-args --params-file /tmp/launch_params_csz7ispj -r detections:=/chase/detections -r depth:=/chaser/camera/depth_image -r alt:=/chaser/alt -r cmd_vel:=/chase_cmd -r status:=/chase/status'].
+[INFO] [rqt_image_view-7]: process has finished cleanly [pid 9648]
+[ERROR] [detector_node-4]: process has died [pid 9642, exit code -2, cmd '/home/singhvi_himank/chase_ws/install/drone_chase/lib/drone_chase/detector_node --ros-args --params-file /tmp/launch_params_fx5856dh -r image:=/chaser/camera/image -r detections:=/chase/detections -r annotated:=/chase/annotated'].
+[INFO] [gz-2]: process has finished cleanly [pid 9638]
+[ERROR] [gz-1]: process[gz-1] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [gz-1]: sending signal 'SIGTERM' to process[gz-1]
+[ERROR] [gz-1]: process[gz-1] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+[INFO] [gz-1]: sending signal 'SIGKILL' to process[gz-1]
+[ERROR] [gz-1]: process has died [pid 9636, exit code -9, cmd 'gz sim -r -s /home/singhvi_himank/chase_ws/install/drone_chase/share/drone_chase/worlds/chase.sdf'].

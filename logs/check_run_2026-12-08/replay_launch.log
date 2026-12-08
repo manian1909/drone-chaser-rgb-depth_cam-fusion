@@ -1,0 +1,26 @@
+[INFO] [launch]: All log files can be found below /home/singhvi_himank/.ros/log/2026-12-08-12-12-14-637493-sus1909-2268
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ros2-1]: process started with pid [2269]
+[INFO] [detector_node-2]: process started with pid [2271]
+[INFO] [chase_node-3]: process started with pid [2273]
+[ros2-1] stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796712135.040274236] [rosbag2_compression]: Decompressing /home/singhvi_himank/chase_demo/bag/bag_0.db3.zstd
+[detector_node-2] [INFO] [1796712136.635247386] [detector]: detector ready: /home/singhvi_himank/chase_ws/weights/model.pt
+[ros2-1] [INFO] [1796712147.699542951] [rosbag2_storage]: Opened database '/home/singhvi_himank/chase_demo/bag/bag_0.db3' for READ_ONLY.
+[ros2-1] [INFO] [1796712147.699639937] [rosbag2_player]: Set rate to 1
+[ros2-1] [INFO] [1796712147.710592319] [rosbag2_player]: Adding keyboard callbacks.
+[ros2-1] [INFO] [1796712147.710635812] [rosbag2_player]: Press SPACE for Pause/Resume
+[ros2-1] [INFO] [1796712147.710640944] [rosbag2_player]: Press CURSOR_RIGHT for Play Next Message
+[ros2-1] [INFO] [1796712147.710644665] [rosbag2_player]: Press CURSOR_UP for Increase Rate 10%
+[ros2-1] [INFO] [1796712147.710648333] [rosbag2_player]: Press CURSOR_DOWN for Decrease Rate 10%
+[ros2-1] [INFO] [1796712147.711439010] [rosbag2_storage]: Opened database '/home/singhvi_himank/chase_demo/bag/bag_0.db3' for READ_ONLY.
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+[INFO] [chase_node-3]: sending signal 'SIGINT' to process[chase_node-3]
+[INFO] [detector_node-2]: sending signal 'SIGINT' to process[detector_node-2]
+[INFO] [ros2-1]: sending signal 'SIGINT' to process[ros2-1]
+[ros2-1] [INFO] [1796712208.019885866] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2-1] [INFO] [1796712208.028013479] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[chase_node-3] [INFO] [1796712208.142591007] [chase]: sent hover (zero velocity) on exit
+[INFO] [ros2-1]: process has finished cleanly [pid 2269]
+[INFO] [chase_node-3]: process has finished cleanly [pid 2273]
+[INFO] [detector_node-2]: process has finished cleanly [pid 2271]

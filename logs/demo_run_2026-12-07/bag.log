@@ -1,0 +1,22 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796647243.411650913] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1796647243.413788202] [rosbag2_storage]: Opened database '/home/singhvi_himank/chase_demo/bag/bag_0.db3' for READ_WRITE.
+[INFO] [1796647243.416504756] [rosbag2_recorder]: Listening for topics...
+[INFO] [1796647243.416519640] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1796647243.419948556] [rosbag2_recorder]: Subscribed to topic '/model/target/odometry'
+[INFO] [1796647243.421473716] [rosbag2_recorder]: Subscribed to topic '/sim_status'
+[INFO] [1796647243.422611930] [rosbag2_recorder]: Subscribed to topic '/model/chaser/odometry'
+[INFO] [1796647243.424342257] [rosbag2_recorder]: Subscribed to topic '/clock'
+[INFO] [1796647243.425858186] [rosbag2_recorder]: Subscribed to topic '/chaser/camera/image'
+[INFO] [1796647243.427011966] [rosbag2_recorder]: Subscribed to topic '/chaser/spectator'
+[INFO] [1796647243.427842706] [rosbag2_recorder]: Subscribed to topic '/chaser/camera/depth_image'
+[INFO] [1796647243.428786745] [rosbag2_recorder]: Subscribed to topic '/chaser/alt'
+[INFO] [1796647243.429864401] [rosbag2_recorder]: Subscribed to topic '/chase_cmd'
+[INFO] [1796647243.430846506] [rosbag2_recorder]: Subscribed to topic '/chase/status'
+[INFO] [1796647243.432278898] [rosbag2_recorder]: Subscribed to topic '/chase/detections'
+[INFO] [1796647243.433298354] [rosbag2_recorder]: Subscribed to topic '/chase/annotated'
+[INFO] [1796647243.433429601] [rosbag2_recorder]: Recording...
+[INFO] [1796647243.433766742] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1796647835.834819525] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1796647835.844650749] [rosbag2_compression]: Compressing file: /home/singhvi_himank/chase_demo/bag/bag_0.db3
+[INFO] [1796647850.979958126] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1796647850.983087826] [rosbag2_recorder]: Recording stopped

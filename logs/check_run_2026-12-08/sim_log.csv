@@ -1,0 +1,275 @@
+t,phase,true_dist,chaser_z,cmd_vx,cmd_vz,cmd_yaw,chase_status
+0.08,take-off,8.000,0.10,0.00,0.00,0.00,
+0.10,take-off,8.000,0.09,0.00,0.00,0.00,
+0.15,take-off,8.000,0.00,0.00,0.00,0.00,
+0.20,take-off,8.000,0.00,0.00,0.00,0.00,
+0.25,take-off,8.000,0.01,0.00,0.00,0.00,
+0.30,take-off,8.000,0.01,0.00,0.00,0.00,
+0.35,take-off,8.000,0.03,0.00,0.00,0.00,
+0.40,take-off,8.000,0.04,0.00,0.00,0.00,
+0.45,take-off,8.000,0.07,0.00,0.00,0.00,
+0.50,take-off,8.000,0.08,0.00,0.00,0.00,
+0.55,take-off,7.999,0.11,0.00,0.00,0.00,
+0.60,take-off,7.998,0.15,0.00,0.00,0.00,
+0.65,take-off,7.997,0.17,1.50,0.00,-0.00,CHASING  dist 7.74 m  fwd +1.50  up +0.00  yaw +0 deg/s
+0.70,take-off,7.996,0.19,1.50,0.00,-0.00,CHASING  dist 7.74 m  fwd +1.50  up +0.00  yaw +0 deg/s
+0.75,take-off,7.995,0.23,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+0.80,take-off,7.994,0.26,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+0.85,take-off,7.992,0.30,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+0.90,take-off,7.991,0.33,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+0.95,take-off,7.989,0.38,1.50,0.00,-0.00,CHASING  dist 7.74 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.00,take-off,7.988,0.41,1.50,0.00,-0.00,CHASING  dist 7.74 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.05,take-off,7.986,0.46,1.50,0.00,-0.00,CHASING  dist 7.74 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.10,take-off,7.985,0.49,1.50,0.00,-0.00,CHASING  dist 7.74 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.15,take-off,7.983,0.54,1.50,0.00,-0.00,CHASING  dist 7.74 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.20,take-off,7.981,0.57,1.50,0.00,-0.00,CHASING  dist 7.74 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.25,take-off,7.980,0.63,1.50,0.00,-0.00,CHASING  dist 7.74 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.30,take-off,7.978,0.66,1.50,0.00,-0.00,CHASING  dist 7.74 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.35,take-off,7.977,0.71,1.50,0.00,-0.00,CHASING  dist 7.74 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.40,take-off,7.975,0.75,1.50,0.00,-0.00,CHASING  dist 7.74 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.45,take-off,7.974,0.80,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.50,take-off,7.973,0.84,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.55,take-off,7.971,0.90,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.60,take-off,7.970,0.93,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.65,take-off,7.969,0.99,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.70,take-off,7.967,1.03,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.75,take-off,7.966,1.08,1.50,0.00,-0.00,CHASING  dist 7.71 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.80,take-off,7.965,1.12,1.50,0.00,-0.00,CHASING  dist 7.71 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.85,take-off,7.963,1.18,1.50,0.00,-0.00,CHASING  dist 7.71 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.90,take-off,7.962,1.22,1.50,0.00,-0.00,CHASING  dist 7.71 m  fwd +1.50  up +0.00  yaw +0 deg/s
+1.95,take-off,7.961,1.27,1.50,0.00,-0.00,CHASING  dist 7.70 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.00,take-off,7.960,1.31,1.50,0.00,-0.00,CHASING  dist 7.70 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.05,take-off,7.958,1.37,1.50,0.00,-0.00,CHASING  dist 7.70 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.10,take-off,7.957,1.41,1.50,0.00,-0.00,CHASING  dist 7.70 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.15,take-off,7.956,1.47,1.50,0.00,-0.00,CHASING  dist 7.70 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.20,take-off,7.955,1.51,1.50,0.00,-0.00,CHASING  dist 7.70 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.25,take-off,7.953,1.57,1.50,0.00,-0.00,CHASING  dist 7.70 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.30,take-off,7.952,1.61,1.50,0.00,-0.00,CHASING  dist 7.70 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.35,take-off,7.951,1.66,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.40,take-off,7.950,1.70,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.45,take-off,7.948,1.76,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.50,take-off,7.947,1.80,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.55,take-off,7.945,1.86,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.60,take-off,7.944,1.90,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.65,take-off,7.943,1.96,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.70,take-off,7.942,2.00,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.75,take-off,7.940,2.06,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.80,take-off,7.939,2.10,1.50,0.00,-0.00,CHASING  dist 7.69 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.85,take-off,7.938,2.16,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.90,take-off,7.937,2.20,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+2.95,take-off,7.935,2.26,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.00,take-off,7.934,2.30,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.05,take-off,7.933,2.36,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.10,take-off,7.932,2.40,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.15,take-off,7.930,2.46,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.20,take-off,7.929,2.50,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.25,take-off,7.928,2.56,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.30,take-off,7.927,2.60,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.35,take-off,7.925,2.66,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.40,take-off,7.924,2.70,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.45,take-off,7.922,2.76,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.50,take-off,7.921,2.80,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.55,take-off,7.920,2.86,1.50,0.00,-0.00,CHASING  dist 7.68 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.60,take-off,7.918,2.92,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.65,take-off,7.917,2.96,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.70,take-off,7.916,3.00,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.75,take-off,7.915,3.06,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.80,take-off,7.914,3.10,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.85,take-off,7.912,3.16,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.90,take-off,7.911,3.20,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+3.95,take-off,7.910,3.26,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.00,take-off,7.909,3.30,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.05,take-off,7.907,3.36,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.10,take-off,7.906,3.40,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.15,take-off,7.905,3.46,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.20,take-off,7.904,3.50,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.25,take-off,7.902,3.56,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.30,take-off,7.901,3.60,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.35,take-off,7.900,3.66,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.40,take-off,7.899,3.70,1.50,0.00,-0.00,CHASING  dist 7.67 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.45,take-off,7.897,3.76,1.50,0.00,-0.00,CHASING  dist 7.64 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.50,take-off,7.896,3.80,1.50,0.00,-0.00,CHASING  dist 7.64 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.55,take-off,7.895,3.86,1.50,0.00,-0.00,CHASING  dist 7.64 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.60,take-off,7.894,3.90,1.50,0.00,-0.00,CHASING  dist 7.64 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.65,take-off,7.892,3.96,1.50,0.00,-0.00,CHASING  dist 7.64 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.70,take-off,7.891,4.00,1.50,0.00,-0.00,CHASING  dist 7.64 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.75,take-off,7.889,4.06,1.50,0.00,-0.00,CHASING  dist 7.64 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.80,take-off,7.888,4.10,1.50,0.00,-0.00,CHASING  dist 7.64 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.85,take-off,7.887,4.16,1.50,0.00,-0.00,CHASING  dist 7.63 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.90,take-off,7.885,4.22,1.50,0.00,-0.00,CHASING  dist 7.63 m  fwd +1.50  up +0.00  yaw +0 deg/s
+4.95,take-off,7.884,4.26,1.50,0.00,-0.00,CHASING  dist 7.63 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.00,take-off,7.883,4.30,1.50,0.00,-0.00,CHASING  dist 7.63 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.05,take-off,7.882,4.36,1.50,0.00,-0.00,CHASING  dist 7.63 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.10,take-off,7.881,4.40,1.50,0.00,-0.00,CHASING  dist 7.63 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.15,take-off,7.879,4.46,1.50,0.00,-0.00,CHASING  dist 7.62 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.20,take-off,7.878,4.50,1.50,0.00,-0.00,CHASING  dist 7.62 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.25,take-off,7.877,4.56,1.50,0.00,-0.00,CHASING  dist 7.62 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.30,take-off,7.876,4.60,1.50,0.00,-0.00,CHASING  dist 7.62 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.35,take-off,7.874,4.66,1.50,0.00,-0.00,CHASING  dist 7.62 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.40,take-off,7.873,4.70,1.50,0.00,-0.00,CHASING  dist 7.62 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.45,take-off,7.872,4.76,1.50,0.00,-0.00,CHASING  dist 7.62 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.50,take-off,7.871,4.80,1.50,0.00,-0.00,CHASING  dist 7.62 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.55,take-off,7.869,4.86,1.50,0.00,-0.00,CHASING  dist 7.61 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.60,take-off,7.868,4.92,1.50,0.00,-0.00,CHASING  dist 7.61 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.65,take-off,7.867,4.96,1.50,0.00,-0.00,CHASING  dist 7.61 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.70,take-off,7.865,5.02,1.50,0.00,-0.00,CHASING  dist 7.61 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.75,take-off,7.864,5.06,1.50,0.00,-0.00,CHASING  dist 7.61 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.80,take-off,7.863,5.09,1.50,0.00,-0.00,CHASING  dist 7.61 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.85,take-off,7.862,5.15,1.50,0.00,-0.00,CHASING  dist 7.61 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.90,take-off,7.861,5.18,1.50,0.00,-0.00,CHASING  dist 7.61 m  fwd +1.50  up +0.00  yaw +0 deg/s
+5.95,take-off,7.859,5.22,1.50,0.00,-0.00,CHASING  dist 7.61 m  fwd +1.50  up +0.00  yaw +0 deg/s
+6.00,take-off,7.859,5.25,1.50,0.00,-0.00,CHASING  dist 7.61 m  fwd +1.50  up +0.00  yaw +0 deg/s
+6.05,take-off,7.858,5.28,1.50,0.00,-0.00,CHASING  dist 7.61 m  fwd +1.50  up +0.00  yaw +0 deg/s
+6.10,take-off,7.857,5.30,1.50,0.00,-0.00,CHASING  dist 7.61 m  fwd +1.50  up +0.00  yaw +0 deg/s
+6.15,take-off,7.856,5.33,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+6.20,hover,7.856,5.35,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+6.25,hover,7.855,5.38,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+6.30,hover,7.855,5.39,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+6.35,hover,7.855,5.41,1.50,0.00,-0.00,CHASING  dist 7.60 m  fwd +1.50  up +0.00  yaw +0 deg/s
+6.40,hover,7.855,5.42,1.50,0.00,-0.00,CHASING  dist 7.60 m  fwd +1.50  up +0.00  yaw +0 deg/s
+6.45,hover,7.855,5.44,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+6.50,hover,7.856,5.45,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+6.55,hover,7.855,5.47,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+6.60,hover,7.852,5.48,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+6.65,hover,7.845,5.49,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+6.70,hover,7.835,5.51,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+6.75,hover,7.827,5.51,1.50,0.00,-0.00,CHASING  dist 7.53 m  fwd +1.50  up +0.00  yaw +0 deg/s
+6.80,hover,7.819,5.52,1.50,0.00,-0.00,CHASING  dist 7.53 m  fwd +1.50  up +0.00  yaw +0 deg/s
+6.85,hover,7.806,5.53,1.50,0.00,-0.00,CHASING  dist 7.53 m  fwd +1.50  up +0.00  yaw +0 deg/s
+6.90,hover,7.798,5.54,1.50,0.00,-0.00,CHASING  dist 7.53 m  fwd +1.50  up +0.00  yaw +0 deg/s
+6.95,hover,7.785,5.55,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+7.00,hover,7.775,5.55,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+7.05,hover,7.757,5.56,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+7.10,hover,7.741,5.56,1.50,0.08,-0.00,CHASING  dist 7.53 m  fwd +1.50  up +0.08  yaw +0 deg/s
+7.15,hover,7.714,5.57,1.50,0.08,-0.00,CHASING  dist 7.53 m  fwd +1.50  up +0.08  yaw +0 deg/s
+7.20,hover,7.684,5.58,1.50,0.08,-0.00,CHASING  dist 7.53 m  fwd +1.50  up +0.08  yaw +0 deg/s
+7.25,hover,7.663,5.58,1.50,0.08,-0.00,CHASING  dist 7.53 m  fwd +1.50  up +0.08  yaw +0 deg/s
+7.30,hover,7.641,5.59,1.50,0.08,-0.00,CHASING  dist 7.53 m  fwd +1.50  up +0.08  yaw +0 deg/s
+7.35,hover,7.606,5.59,1.50,0.08,-0.00,CHASING  dist 7.53 m  fwd +1.50  up +0.08  yaw +0 deg/s
+7.40,hover,7.568,5.60,1.50,0.08,-0.00,CHASING  dist 7.53 m  fwd +1.50  up +0.08  yaw +0 deg/s
+7.45,hover,7.540,5.60,1.50,0.08,-0.00,CHASING  dist 7.53 m  fwd +1.50  up +0.08  yaw +0 deg/s
+7.50,hover,7.510,5.60,0.00,0.12,-0.00,CHASING  dist ?  fwd +0.00  up +0.12  yaw +0 deg/s
+7.55,hover,7.459,5.60,0.00,0.12,-0.00,CHASING  dist ?  fwd +0.00  up +0.12  yaw +0 deg/s
+7.60,hover,7.422,5.61,0.00,0.12,-0.00,CHASING  dist ?  fwd +0.00  up +0.12  yaw +0 deg/s
+7.65,hover,7.361,5.61,0.00,0.14,-0.00,CHASING  dist ?  fwd +0.00  up +0.14  yaw +0 deg/s
+7.70,hover,7.318,5.61,0.00,0.14,-0.00,CHASING  dist ?  fwd +0.00  up +0.14  yaw +0 deg/s
+7.75,hover,7.253,5.61,0.00,0.14,-0.00,CHASING  dist ?  fwd +0.00  up +0.14  yaw +0 deg/s
+7.80,hover,7.189,5.61,0.00,0.14,-0.00,CHASING  dist ?  fwd +0.00  up +0.14  yaw +0 deg/s
+7.85,hover,7.149,5.62,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+7.90,hover,7.112,5.62,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+7.95,hover,7.063,5.63,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+8.00,hover,7.034,5.63,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+8.05,hover,6.999,5.63,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+8.10,hover,6.980,5.63,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+8.15,hover,6.957,5.63,1.50,-0.09,-0.00,CHASING  dist 6.77 m  fwd +1.50  up -0.09  yaw +0 deg/s
+8.20,hover,6.946,5.63,1.50,-0.09,-0.00,CHASING  dist 6.77 m  fwd +1.50  up -0.09  yaw +0 deg/s
+8.25,hover,6.935,5.64,1.50,-0.09,-0.00,CHASING  dist 6.77 m  fwd +1.50  up -0.09  yaw +0 deg/s
+8.30,hover,6.930,5.64,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+8.35,hover,6.924,5.64,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+8.40,hover,6.919,5.64,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+8.45,hover,6.908,5.64,0.00,0.08,-0.00,CHASING  dist ?  fwd +0.00  up +0.08  yaw +0 deg/s
+8.50,hover,6.898,5.64,0.00,0.08,-0.00,CHASING  dist ?  fwd +0.00  up +0.08  yaw +0 deg/s
+8.55,hover,6.879,5.64,1.50,0.10,-0.00,CHASING  dist 6.55 m  fwd +1.50  up +0.10  yaw +0 deg/s
+8.60,hover,6.864,5.64,1.50,0.10,-0.00,CHASING  dist 6.55 m  fwd +1.50  up +0.10  yaw +0 deg/s
+8.65,hover,6.841,5.65,1.50,0.10,-0.00,CHASING  dist 6.55 m  fwd +1.50  up +0.10  yaw +0 deg/s
+8.70,hover,6.825,5.65,1.50,0.10,-0.00,CHASING  dist 6.55 m  fwd +1.50  up +0.10  yaw +0 deg/s
+8.75,hover,6.801,5.65,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+8.80,hover,6.784,5.65,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+8.85,hover,6.754,5.66,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+8.90,hover,6.731,5.66,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+8.95,hover,6.693,5.66,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.00,hover,6.666,5.67,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.05,hover,6.625,5.67,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.10,hover,6.598,5.67,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.15,hover,6.560,5.67,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.20,hover,6.537,5.67,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.25,hover,6.507,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.30,hover,6.489,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.35,hover,6.468,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.40,hover,6.456,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.45,hover,6.443,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.50,hover,6.436,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.55,hover,6.429,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.60,hover,6.426,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.65,hover,6.422,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.70,hover,6.421,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.75,hover,6.419,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.80,hover,6.418,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.85,hover,6.416,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.90,hover,6.415,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+9.95,hover,6.412,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.00,hover,6.410,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.05,hover,6.407,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.10,hover,6.405,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.15,hover,6.402,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.20,hover,6.400,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.25,hover,6.396,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.30,hover,6.394,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.35,hover,6.391,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.40,hover,6.389,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.45,hover,6.387,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.50,hover,6.385,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.55,hover,6.383,5.69,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.60,hover,6.381,5.69,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.65,hover,6.380,5.69,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.70,hover,6.378,5.69,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.75,hover,6.377,5.69,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.80,hover,6.376,5.69,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.85,hover,6.374,5.69,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.90,hover,6.373,5.69,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+10.95,hover,6.372,5.69,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+11.00,hover,6.371,5.69,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+11.05,hover,6.369,5.69,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+11.10,hover,6.368,5.69,0.00,0.00,-0.00,searching/hover  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+11.15,hover,6.367,5.69,1.50,0.00,-0.00,CHASING  dist 6.13 m  fwd +1.50  up +0.00  yaw +0 deg/s
+11.20,hover,6.366,5.69,1.50,0.00,-0.00,CHASING  dist 6.13 m  fwd +1.50  up +0.00  yaw +0 deg/s
+11.25,hover,6.365,5.69,1.50,0.00,-0.00,CHASING  dist 6.13 m  fwd +1.50  up +0.00  yaw +0 deg/s
+11.30,hover,6.365,5.69,1.50,0.00,-0.00,CHASING  dist 6.13 m  fwd +1.50  up +0.00  yaw +0 deg/s
+11.35,hover,6.364,5.69,1.50,0.00,-0.00,CHASING  dist 6.13 m  fwd +1.50  up +0.00  yaw +0 deg/s
+11.40,hover,6.361,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+11.45,hover,6.354,5.69,1.50,0.10,-0.00,CHASING  dist 6.02 m  fwd +1.50  up +0.10  yaw +0 deg/s
+11.50,hover,6.339,5.70,1.50,0.10,-0.00,CHASING  dist 6.02 m  fwd +1.50  up +0.10  yaw +0 deg/s
+11.55,hover,6.326,5.70,1.50,0.10,-0.00,CHASING  dist 6.02 m  fwd +1.50  up +0.10  yaw +0 deg/s
+11.60,hover,6.310,5.70,1.50,0.10,-0.00,CHASING  dist 6.02 m  fwd +1.50  up +0.10  yaw +0 deg/s
+11.65,hover,6.281,5.70,1.50,0.10,-0.00,CHASING  dist 6.02 m  fwd +1.50  up +0.10  yaw +0 deg/s
+11.70,hover,6.258,5.70,1.50,0.10,-0.00,CHASING  dist 6.02 m  fwd +1.50  up +0.10  yaw +0 deg/s
+11.75,hover,6.218,5.69,0.00,0.16,-0.00,CHASING  dist ?  fwd +0.00  up +0.16  yaw +0 deg/s
+11.80,hover,6.188,5.69,0.00,0.16,-0.00,CHASING  dist ?  fwd +0.00  up +0.16  yaw +0 deg/s
+11.85,hover,6.136,5.69,0.00,0.16,-0.00,CHASING  dist ?  fwd +0.00  up +0.16  yaw +0 deg/s
+11.90,hover,6.098,5.69,0.00,0.16,-0.00,CHASING  dist ?  fwd +0.00  up +0.16  yaw +0 deg/s
+11.95,hover,6.036,5.68,0.00,0.16,-0.00,CHASING  dist ?  fwd +0.00  up +0.16  yaw +0 deg/s
+12.00,hover,5.994,5.68,0.00,0.16,-0.00,CHASING  dist ?  fwd +0.00  up +0.16  yaw +0 deg/s
+12.05,hover,5.932,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.10,hover,5.893,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.15,hover,5.838,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.20,hover,5.806,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.25,hover,5.765,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.30,hover,5.742,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.35,hover,5.714,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.40,hover,5.700,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.45,hover,5.684,5.69,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.50,hover,5.676,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.55,hover,5.668,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.60,hover,5.665,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.65,hover,5.661,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.70,hover,5.660,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.75,hover,5.658,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.80,hover,5.656,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.85,hover,5.654,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.90,hover,5.652,5.68,0.00,0.00,-0.00,CHASING  dist ?  fwd +0.00  up +0.00  yaw +0 deg/s
+12.95,hover,5.649,5.68,1.50,0.00,-0.00,CHASING  dist 5.38 m  fwd +1.50  up +0.00  yaw +0 deg/s
+13.00,hover,5.646,5.68,1.50,0.00,-0.00,CHASING  dist 5.38 m  fwd +1.50  up +0.00  yaw +0 deg/s
+13.05,hover,5.643,5.68,1.50,0.00,-0.00,CHASING  dist 5.38 m  fwd +1.50  up +0.00  yaw +0 deg/s
+13.10,hover,5.640,5.68,1.50,0.00,-0.00,CHASING  dist 5.38 m  fwd +1.50  up +0.00  yaw +0 deg/s
+13.15,hover,5.637,5.68,1.50,0.00,-0.00,CHASING  dist 5.34 m  fwd +1.50  up +0.00  yaw +0 deg/s
+13.20,hover,5.633,5.68,1.50,0.00,-0.00,CHASING  dist 5.34 m  fwd +1.50  up +0.00  yaw +0 deg/s
+13.25,hover,5.623,5.68,1.50,0.00,-0.00,CHASING  dist 5.34 m  fwd +1.50  up +0.00  yaw +0 deg/s
+13.30,hover,5.613,5.68,1.50,0.10,-0.00,CHASING  dist 5.31 m  fwd +1.50  up +0.10  yaw +0 deg/s
+13.35,hover,5.592,5.68,0.00,0.16,-0.00,CHASING  dist ?  fwd +0.00  up +0.16  yaw +0 deg/s
+13.40,hover,5.574,5.68,0.00,0.16,-0.00,CHASING  dist ?  fwd +0.00  up +0.16  yaw +0 deg/s
+13.46,hover,5.539,5.67,0.00,0.16,-0.00,CHASING  dist ?  fwd +0.00  up +0.16  yaw +0 deg/s
+13.50,hover,5.511,5.67,1.50,0.18,-0.00,CHASING  dist 5.11 m  fwd +1.50  up +0.18  yaw +0 deg/s
+13.55,hover,5.462,5.66,1.50,0.17,-0.00,CHASING  dist 5.07 m  fwd +1.50  up +0.17  yaw +0 deg/s
+13.60,hover,5.428,5.66,1.50,0.17,-0.00,CHASING  dist 5.07 m  fwd +1.50  up +0.17  yaw +0 deg/s
+13.65,hover,5.376,5.66,1.50,0.17,-0.00,CHASING  dist 5.07 m  fwd +1.50  up +0.17  yaw +0 deg/s
+13.70,hover,5.341,5.66,1.50,0.13,-0.00,CHASING  dist 5.10 m  fwd +1.50  up +0.13  yaw +0 deg/s
