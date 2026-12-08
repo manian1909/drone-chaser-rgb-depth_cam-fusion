@@ -65,13 +65,13 @@ ros2 launch drone_chase replay.launch.py bag:=$PWD/chase_demo_bag
 ros2 run drone_chase replay_check
 ```
 
-Our result: 392 status messages, 95% locked, median |depth - true| 0.31 m. Depth sees the near surface of the target, while the true distance is centre to centre.
+Our result with the current code: 388 status messages, 95% locked, 96% with a depth reading, median |depth - true| 0.33 m. Depth sees the near surface of the target, while the true distance is centre to centre. Before the depth sync fix (2026-12-08) only 75% of messages had a depth reading; see Section 6 of the report.
 
 ## 4. Run the live simulation (needs Gazebo Garden)
 
 ```bash
 ros2 launch drone_chase sim.launch.py      # Gazebo window + live detector window
-~/chase_ws/run_test.sh 330                 # headless run + score table
+~/chase_ws/run_test.sh                     # headless run + score table
 ~/chase_ws/record_demo.sh 600              # GUI run recorded to a bag, then: ros2 run drone_chase make_video <out>/bag
 ```
 

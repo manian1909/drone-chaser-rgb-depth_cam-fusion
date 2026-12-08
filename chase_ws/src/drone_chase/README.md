@@ -23,7 +23,7 @@ turn first then advance, never descend below `min_alt` (3 m) or when altitude is
 cd ~/chase_ws && source /opt/ros/humble/setup.bash && colcon build --symlink-install && source install/setup.bash
 ros2 launch drone_chase sim.launch.py                 # Gazebo window + live boxes window (rqt_image_view)
 ros2 launch drone_chase sim.launch.py gui:=false      # headless
-~/chase_ws/run_test.sh 330                            # headless 5-min test + score table
+~/chase_ws/run_test.sh                                # headless 5-min test + score table
 ```
 
 Launch args: `weights:=` (.pt / .onnx / .engine, default `~/chase_ws/weights/model.pt`), `conf:=` (sim default 0.2), `imgsz:=`.

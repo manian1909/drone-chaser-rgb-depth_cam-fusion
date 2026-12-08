@@ -1,0 +1,5 @@
+target manoeuvre        secs  closest   final   alt
+take-off                   6    7.86m   7.86m   5.3
+hover                     15    3.21m   3.58m   5.8
+fly away 1 m/s             2    3.41m   4.11m   5.8
+overall: closest 3.21 m, time within 2.5-4.5 m: 81%
