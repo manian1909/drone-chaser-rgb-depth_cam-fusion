@@ -85,3 +85,4 @@ The replay is open loop: the recorded camera does not react to new commands, so 
 | GUI, recorded (the video) | 95.9% | 58.1% | 2.32 m |
 
 In the GUI run the detector runs at about 3 Hz on CPU, which is why the gap drifts more there.
+
