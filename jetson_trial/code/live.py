@@ -48,10 +48,10 @@ def selftest():
     print("selftest ok")
 
 class Zed:
-    def __init__(self, res):
+    def __init__(self, res, depth_mode="PERFORMANCE"):
         import pyzed.sl as sl
         self.sl, self.cam = sl, sl.Camera()
-        p = sl.InitParameters(camera_resolution=getattr(sl.RESOLUTION, res), camera_fps=30, depth_mode=sl.DEPTH_MODE.PERFORMANCE, coordinate_units=sl.UNIT.METER)
+        p = sl.InitParameters(camera_resolution=getattr(sl.RESOLUTION, res), camera_fps=30, depth_mode=getattr(sl.DEPTH_MODE, depth_mode), coordinate_units=sl.UNIT.METER)
         assert self.cam.open(p) == sl.ERROR_CODE.SUCCESS, "cannot open ZED"
         cal = self.cam.get_camera_information().camera_configuration.calibration_parameters.left_cam
         self.hfov = math.degrees(2 * math.atan(cal.image_size.width / (2 * cal.fx)))
@@ -65,8 +65,13 @@ class Mav:
     GUIDED = 4  # ArduCopter custom_mode number
     def __init__(self, port, baud):
         from pymavlink import mavutil
-        self.m = mavutil.mavlink_connection(port, baud=baud); self.m.wait_heartbeat(timeout=10)
-        assert self.m.target_system, f"no heartbeat from flight controller on {port}"
+        for _ in range(4):  # the Cube can re-enumerate on USB when the ZED powers up: reopen the port
+            try:
+                self.m = mavutil.mavlink_connection(port, baud=baud); self.m.wait_heartbeat(timeout=10)
+                if self.m.target_system: break
+            except Exception as e: print("waiting for flight controller:", e)
+            time.sleep(3)
+        assert getattr(self, "m", None) and self.m.target_system, f"no heartbeat from flight controller on {port}"
         self.mavlink, self.mode, self.t0 = mavutil.mavlink, None, time.time()
         print("flight controller connected, system", self.m.target_system)
     def guided(self):

@@ -51,18 +51,37 @@ def commands(box, dist, W, H, hfov, gap, max_v, max_yaw, alt, min_alt, tgt_v=0.0
 
 class Link(Mav):
     def __init__(self, port, baud):
-        super().__init__(port, baud); self.alt = None
+        super().__init__(port, baud); self.alt = self.my_vx = self.gps_t = None; self.fix = self.sats = 0; self.armed = False
+        self.px4 = self.m.messages['HEARTBEAT'].autopilot == self.mavlink.MAV_AUTOPILOT_PX4  # Cube runs PX4: OFFBOARD, not GUIDED
         self.m.mav.request_data_stream_send(self.m.target_system, self.m.target_component, self.mavlink.MAV_DATA_STREAM_ALL, 10, 1)
+        for msg_id in (30, 33):  # PX4 ignores the line above: ask for ATTITUDE and GLOBAL_POSITION_INT at 10 Hz
+            self.m.mav.command_long_send(self.m.target_system, self.m.target_component, 511, 0, msg_id, 100000, 0, 0, 0, 0, 0)
     def poll(self):  # read everything (live.Mav.guided would drop the altitude messages)
         while (msg := self.m.recv_match(blocking=False)):
             if msg.get_srcSystem() != self.m.target_system: continue
             t = msg.get_type()
-            if t == "HEARTBEAT" and msg.autopilot != self.mavlink.MAV_AUTOPILOT_INVALID: self.mode = msg.custom_mode
-            elif t == "GLOBAL_POSITION_INT": self.alt = msg.relative_alt / 1000
-        return self.mode == self.GUIDED
+            if t == "HEARTBEAT" and msg.autopilot != self.mavlink.MAV_AUTOPILOT_INVALID:
+                self.mode, self.armed = msg.custom_mode, bool(msg.base_mode & self.mavlink.MAV_MODE_FLAG_SAFETY_ARMED)
+            elif t == "GLOBAL_POSITION_INT":  # GPS+EKF: altitude and our measured ground speed along our nose
+                self.alt, self.gps_t = msg.relative_alt / 1000, time.time()
+                h = math.radians(msg.hdg / 100) if msg.hdg != 65535 else None
+                self.my_vx = (msg.vx * math.cos(h) + msg.vy * math.sin(h)) / 100 if h is not None else None
+            elif t == "GPS_RAW_INT": self.fix, self.sats = msg.fix_type, msg.satellites_visible
+            elif t == "ATTITUDE": self.yaw_now = msg.yaw
+        return (self.mode is not None and (self.mode >> 16) & 0xFF == 6) if self.px4 else self.mode == self.GUIDED  # PX4 main mode 6 = OFFBOARD
+    def gps_ok(self):  # 3D fix, >= 6 satellites, position message under 1 s old
+        return self.fix >= 3 and self.sats >= 6 and self.gps_t is not None and time.time() - self.gps_t < 1.0
     def send(self, vx, vz, yaw):  # body frame velocities + yaw rate, same mask as live.Mav.yaw
         self.m.mav.set_position_target_local_ned_send(int((time.time() - self.t0) * 1000), self.m.target_system, self.m.target_component,
-            self.mavlink.MAV_FRAME_BODY_OFFSET_NED, 0b0000_0101_1100_0111, 0, 0, 0, vx, 0, vz, 0, 0, 0, 0, math.radians(yaw))
+            self.mavlink.MAV_FRAME_BODY_NED if self.px4 else self.mavlink.MAV_FRAME_BODY_OFFSET_NED, 0b0000_0101_1100_0111, 0, 0, 0, vx, 0, vz, 0, 0, 0, 0, math.radians(yaw))
+    def send_att(self, vx, vz, yaw):
+        """BENCH ONLY (props off, no GPS): attitude + thrust setpoints, which PX4 OFFBOARD accepts without a position.
+        Nose-down 5 deg per m/s forward (max 10), yaw target = current yaw + 0.5 s of yaw rate, thrust 0.5 -/+ 0.1 per m/s down."""
+        if not hasattr(self, "yaw_now"): return  # no heading yet: a 0 yaw target would swing the nose to north
+        p = -math.radians(max(-10, min(10, 5 * vx))); y = self.yaw_now + math.radians(yaw) * 0.5
+        q = [math.cos(p / 2) * math.cos(y / 2), -math.sin(p / 2) * math.sin(y / 2), math.sin(p / 2) * math.cos(y / 2), math.cos(p / 2) * math.sin(y / 2)]
+        self.m.mav.set_attitude_target_send(int((time.time() - self.t0) * 1000), self.m.target_system, self.m.target_component,
+            0b0000_0111, q, 0, 0, 0, max(0.2, min(0.8, 0.5 - 0.1 * vz)))
 
 def selftest():
     a = dict(W=640, H=360, hfov=110, gap=3.25, max_v=1.5, max_yaw=20, alt=10, min_alt=3)
@@ -105,7 +124,7 @@ def main():
     link = Link(a.mav, a.baud) if a.mav else None
     conf_, last, miss, rec, t_prev = Confirmer(), None, 0, None, time.time()
     closing, vx = Closing(), 0.0
-    log = open("chase_log.csv", "w"); log.write("t,fps,confirmed,dist_m,dist_src,vx,vz,yaw,guided,alt\n")
+    log = open("chase_log.csv", "w"); log.write("t,fps,confirmed,dist_m,dist_src,vx,vz,yaw,guided,alt,gps_ok,gps_vx\n")
     try:
         while True:
             f, depth = read()
@@ -120,17 +139,20 @@ def main():
             dist, src = distance(depth, tgt, W, hfov, a.drone_w) if tgt else (None, "")
             now = time.time(); guided = link.poll() if link else False
             alt = link.alt if link else None
-            tv = closing.update(dist if ok else None, vx, now - t_prev)
+            gps = link.gps_ok() if link else False
+            my_vx = link.my_vx if gps and link.my_vx is not None else vx  # GPS-measured speed; else assume we fly what we commanded
+            tv = closing.update(dist if ok else None, my_vx, now - t_prev)
             vx, vz, yaw = commands(tgt if ok else None, dist, W, H, hfov, a.gap, a.max_v, a.max_yaw, alt, a.min_alt, tv)
-            if guided: link.send(vx, vz, yaw)
+            if link and not gps: vx = vz = yaw = 0.0                     # no GPS fix: never chase, just hover
+            if guided or link and link.px4: link.send(vx, vz, yaw)      # PX4 only lets the pilot enter OFFBOARD while setpoints stream
             fps = 1 / max(1e-6, now - t_prev); t_prev = now
-            log.write(f"{now:.3f},{fps:.1f},{int(ok)},{dist or ''},{src},{vx:.2f},{vz:.2f},{yaw:.1f},{int(guided)},{alt if alt is not None else ''}\n")
+            log.write(f"{now:.3f},{fps:.1f},{int(ok)},{dist or ''},{src},{vx:.2f},{vz:.2f},{yaw:.1f},{int(guided)},{alt if alt is not None else ''},{int(gps)},{my_vx:.2f}\n")
             if a.show or a.record:
                 if tgt:
                     col = (0, 0, 255) if ok else (0, 200, 255)
                     cv2.rectangle(f, (int(tgt[1]), int(tgt[2])), (int(tgt[3]), int(tgt[4])), col, 2)
                     cv2.putText(f, f"drone {tgt[0]:.2f}" + (f"  {dist:.1f} m ({src})" if dist else ""), (int(tgt[1]), max(15, int(tgt[2]) - 6)), 0, .5, col, 2)
-                mode = "GUIDED - SENDING" if guided else ("not GUIDED - pilot" if link else "no flight controller")
+                mode = ("GUIDED - SENDING" if gps else "GUIDED - NO GPS, HOVER") if guided else ("not GUIDED - pilot" if link else "no flight controller")
                 cv2.putText(f, f"{fps:4.1f} fps  {'CHASING' if ok and tgt else 'searching / hover'}  {mode}", (10, 22), 0, .6, (0, 255, 0), 2)
                 cv2.putText(f, f"fwd {vx:+.1f} m/s  up {-vz:+.1f} m/s  yaw {yaw:+.0f} deg/s", (10, 46), 0, .6, (0, 255, 0), 2)
                 if a.record:
